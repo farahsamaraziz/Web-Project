@@ -1,0 +1,632 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f4f4f4;
+}
+.logo img {
+    background-color: #2E7D32;  /* Same as header */
+    padding: 5px;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+}
+
+
+
+header{
+    background:#1b4332;
+    color:white;
+    padding:15px 50px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    
+}
+
+header h1{
+    font-size:32px;
+}
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+.hero{
+    height:90vh;
+    background:url(images/banner_image.jpeg) center/cover;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    color:white;
+    text-align:center;
+}
+
+
+.hero h2{
+    font-size:55px;
+    margin-bottom:20px;
+}
+
+.hero p {
+    font-size: 24px;  /* Pehle 20px tha ab 24px */
+    margin-bottom: 30px;
+}
+
+.btn{
+    display:inline-block;
+    padding:10px 22px;
+    background:#2d6a4f;
+    color:white !important;
+    text-decoration:none;
+    border-radius:5px;
+    margin-top:12px;
+    font-size:14px;
+    font-weight:bold;
+    cursor:pointer;
+    border:none;
+    transition:background 0.2s;
+}
+.btn:hover{
+    background:#1b4332;
+}
+
+.section-title{
+    text-align:center;
+    margin:40px 0;
+    font-size:40px;
+    color:#1b4332;
+}
+
+.animals-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:25px;
+    padding:20px 50px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    transition:transform 0.3s, box-shadow 0.3s;
+    display:flex;
+    flex-direction:column;
+}
+.card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.25);
+}
+
+.card img{
+    width:100%;
+    height:210px;
+    object-fit:cover;
+    object-position:center;
+    display:block;
+}
+.card-content{
+    padding:18px 20px 20px;
+    display:flex;
+    flex-direction:column;
+    flex:1;
+}
+.card-content h3{ margin-bottom:6px; }
+.card-content p{ flex:1; color:#555; font-size:14px; margin-bottom:10px; }
+.card-content .btn{ display:block; text-align:center; margin-top:auto; }
+
+
+
+.booking-form{
+    width:500px;
+    background:white;
+    margin:50px auto;
+    padding:30px;
+    border-radius:10px;
+}
+.booking-form input,
+.booking-form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+}
+
+.booking-form button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#1b4332;
+    color:white;
+    font-size:18px;
+    cursor:pointer;
+}
+footer{
+    background:#081c15;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+.success-msg{
+    background-color: #d4edda;
+    color: #155724;
+    padding: 12px;
+    margin: 15px auto;
+    width: 300px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* Footer Styles */
+/* Footer Styles */
+footer {
+    background: #1B5E20;
+    color: white;
+    margin-top: 50px;
+    padding: 40px 0 0 0;
+    width: 100%;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 220px;
+    margin-bottom: 30px;
+}
+
+.footer-section h3 {
+    color: #FFC107;
+    margin-bottom: 20px;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.footer-section p {
+    line-height: 1.6;
+    font-size: 14px;
+    color: #e8f5e9;
+    margin-bottom: 10px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-section li {
+    padding: 8px 0;
+    color: #e8f5e9;
+    font-size: 14px;
+}
+
+.footer-section li:hover {
+    color: #FFC107;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-section {
+        min-width: 100%;
+    }
+}
+
+
+/* Filter Dropdown */
+.filter-section {
+    text-align: center;
+    margin: 30px 0;
+    padding: 20px;
+    background: #f5f5f5;
+    border-radius: 10px;
+}
+
+.filter-section label {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 15px;
+    color: #333;
+}
+
+.filter-section select {
+    padding: 10px 15px;
+    font-size: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    background: white;
+    cursor: pointer;
+}
+
+.filter-section select:hover {
+    border-color: #4CAF50;
+}
+
+.no-animals {
+    text-align: center;
+    padding: 50px;
+    font-size: 18px;
+    color: #999;
+}
+
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+.dropdown .dropbtn {
+    cursor: pointer;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 200px;
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+    z-index: 1;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    color: #333 !important;
+    padding: 12px 16px;
+    display: block;
+    text-align: left;
+}
+
+.dropdown-content a:hover {
+    background-color: #4CAF50;
+    color: white !important;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+/* Booking Form Container */
+.booking-container {
+    max-width: 500px;
+    width: 90%;
+    margin: 50px auto;
+    padding: 30px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+/* Form Group */
+.form-group {
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+    box-sizing: border-box;
+}
+
+/* Book Button */
+.btn-book {
+    width: 100%;
+    background: #4CAF50;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    cursor: pointer;
+    box-sizing: border-box;
+}
+
+.btn-book:hover {
+    background: #45a049;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .booking-container {
+        width: 95%;
+        padding: 20px;
+        margin: 30px auto;
+    }
+}
+/* Map Page */
+.map-page {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.map-page h1 {
+    color: #2E7D32;
+    font-size: 36px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.map-page > p {
+    text-align: center;
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* Map Section */
+.map-section {
+    background: #f9f9f9;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+}
+
+.map-section h2 {
+    color: #2E7D32;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Internal Zoo Map */
+
+.zoo-map-container {
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.full-map {
+    width: 80%;          /* 100% se 80% kar diya */
+    max-width: 800px;    /* Maximum 800px tak bara hoga */
+    height: auto;
+    border-radius: 10px;
+    margin: 0 auto;
+    display: block;
+}
+
+.map-details {
+    text-align: center;
+}
+
+.zones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+.zone {
+    background: #4CAF50;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+/* Google Map */
+.google-map-container {
+    border-radius: 15px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.location-info {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.location-info p {
+    margin: 10px 0;
+    color: #333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .map-section {
+        padding: 20px;
+    }
+    
+    .zone {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Map Page Styles - Same as other pages */
+.map-section {
+    background: #f9f9f9;
+    border-radius: 15px;
+    padding: 30px;
+    margin-bottom: 40px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+.map-section h2 {
+    color: #2E7D32;
+    margin-bottom: 25px;
+    text-align: center;
+    font-size: 24px;
+}
+
+.map-container-internal {
+    text-align: center;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+}
+
+.internal-map {
+    width: 60%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 10px;
+}
+
+.map-legend {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.map-legend h3 {
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.zones-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.zone-tag {
+    background: #4CAF50;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 25px;
+    font-size: 14px;
+}
+
+.google-map-wrapper {
+    background: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.contact-info-box {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    margin-top: 20px;
+    text-align: center;
+}
+
+.contact-info-box p {
+    margin: 10px 0;
+    color: #333;
+}
+
+.page-title {
+    text-align: center;
+    color: #2E7D32;
+    font-size: 36px;
+    margin: 30px 0 10px;
+}
+
+.page-subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .internal-map {
+        width: 90%;
+    }
+    
+    .map-section {
+        padding: 20px;
+    }
+    
+    .zone-tag {
+        width: 100%;
+        text-align: center;
+    }
+}
+/* ========== IMAGE SIZE FIXES ========== */
+
+/* Detail page image: capped height, never full screen */
+.animal-photo {
+    width: 100%;
+    height: 360px !important;
+    max-height: 360px !important;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+/* Hero banner */
+.hero {
+    height: 72vh !important;
+    min-height: 350px;
+    max-height: 580px;
+}
+
+/* Visit section welcome image */
+.visit-section-img {
+    width: 100%;
+    max-width: 480px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 20px;
+    display: block;
+}
+
+/* Zoo map image */
+.map-section img {
+    width: 55% !important;
+    max-width: 500px !important;
+    height: auto !important;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Social icons */
+footer img[alt="WhatsApp"],
+footer img[alt="Facebook"],
+footer img[alt="Instagram"],
+footer img[alt="Twitter"] {
+    width: 35px !important;
+    height: 35px !important;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .animal-photo { height: 230px !important; }
+    .hero { height: 55vh !important; min-height: 280px; }
+    .card img { height: 170px; }
+    .visit-section-img { height: 200px; }
+    .map-section img { width: 90% !important; }
+}
